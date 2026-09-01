@@ -1,12 +1,12 @@
-# Hi, I'm Aislinn Myths 👋
+# Hi, I'm Aislinn Myths 
 
 Self-taught front-end learner with a background in UX and graphic design, creating clean and simple interfaces on the web.
 
 ## About me
 
-- 🌱 Currently learning **HTML**, **CSS**, and **JavaScript** through small front-end projects.
-- 🎨 Trained in **UX** and **graphic design**, and I bring that perspective into every interface I build.
-- 🧩 I enjoy minimal, clear layouts and paying attention to small details.
+- Currently learning **HTML**, **CSS**, **JavaScript**, **Tailwind** and **React** through front-end projects.
+- Trained in **UX** and **graphic design**, and I bring that perspective into every interface I build.
+- I enjoy minimal, clear layouts and paying attention to small details.
 
 ## Tech & tools
 
@@ -16,7 +16,7 @@ Self-taught front-end learner with a background in UX and graphic design, creati
 
 ## What I'm working on
 
-- *Password-generator*
+- *Quiz*
 - (More projects coming soon as I keep learning and experimenting.)
 
 ## How I like to work
